@@ -128,6 +128,7 @@ def is_filtered_category(category_obj):
         "1_A363395",  # Everyday Market
         "1_DEA3ED5",  # Home & Lifestyle
         "1_B863F57",  # Electronics
+        "1_F89E4BB",  # Healthylife: only marketplace products, always empty
     ]
 
     cat_id = category_obj["NodeId"]

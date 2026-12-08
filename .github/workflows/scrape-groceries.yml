@@ -47,6 +47,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip3 install -r requirements.txt
+      # Authenticated so the browser download is not rate-limited on shared runner IPs
+      - run: python3 -m camoufox fetch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
